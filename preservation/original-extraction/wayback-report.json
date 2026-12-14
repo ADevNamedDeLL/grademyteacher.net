@@ -1,0 +1,35 @@
+{
+  "expected": 12,
+  "downloaded": 11,
+  "failed": 1,
+  "digest_verified": 11,
+  "digest_unavailable": 1,
+  "digest_failed": 0,
+  "external_captures": 0,
+  "missing_for_snapshot_strategy": [],
+  "missing_resources": 8,
+  "warc_records": 0,
+  "failures": [
+    {
+      "capture": {
+        "urlkey": "net,grademyteacher)/images",
+        "timestamp": "20120423232423",
+        "original": "http://grademyteacher.net:80/images",
+        "mimetype": "text/html",
+        "statuscode": "301",
+        "digest": "3WHN6TFCGLM6TOPZRNC2YIMIGFWKDURH",
+        "length": "406",
+        "source": "scope",
+        "depth": 0
+      },
+      "cache_path": "0c61634aac18ac187edc3f8d6ad1554c1f48c64520116a77030fd5af2568d2a6.body",
+      "response_headers": {},
+      "response_status": 0,
+      "raw_size": 0,
+      "decoded_size": 0,
+      "digest_verified": null,
+      "error": "request failed after 5 attempts: https://web.archive.org/web/20120423232423id_/http://grademyteacher.net:80/images: HTTP Error 403: Forbidden"
+    }
+  ],
+  "integrity_failures": []
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "url": "http://domainhelp.tucows.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://grademyteacher.net/robots.txt",
+    "depth": 1
+  },
+  {
+    "url": "http://grademyteacher.net:80/images/index_r3_c2.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://grademyteacher.net:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://twitter.com/himym_cbs",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://grademyteacher.net:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://www.facebook.com/HowIMetYourMotherCBS?ref=ts",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://grademyteacher.net:80/?",
+    "depth": 1
+  },
+  {
+    "url": "http://www.grademyteacher.net:80/images/index_r3_c2.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.grademyteacher.net:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.kolmic.com/?dn=grademyteacher.net&pid=2PON5G6BT",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://grademyteacher.net/robots.txt",
+    "depth": 1
+  },
+  {
+    "url": "https://grademyteacher.net/closed.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "https://grademyteacher.net/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.wdtvs.com",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "https://grademyteacher.net/",
+    "depth": 1
+  }
+]

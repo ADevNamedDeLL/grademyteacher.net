@@ -1,0 +1,14 @@
+{
+  "20080602154552 http://grademyteacher.net/robots.txt": "robots.txt",
+  "20120423232423 http://grademyteacher.net:80/images": "images/index.html",
+  "20120609033904 http://grademyteacher.net:80/?": "index.html",
+  "20190429134519 http://grademyteacher.net/images/index_r3_c2.png": "images/index_r3_c2.png",
+  "20190429134519 http://grademyteacher.net/images/pepperAndPanBG3j.png": "images/pepperAndPanBG3j.png",
+  "20200808204401 http://grademyteacher.net:80/": "index__u_5b9debf1f5.html",
+  "20200810200657 http://www.grademyteacher.net:80/": "_external/www.grademyteacher.net/index.html",
+  "20201101031112 http://grademyteacher.net/": "index__u_e08c6be4d7.html",
+  "20201101133741 http://www.grademyteacher.net/": "_external/www.grademyteacher.net/index__u_9c22504ca8.html",
+  "20211209071132 https://grademyteacher.net/": "index__u_0a3dfb7954.html",
+  "20220812225905 http://www.grademyteacher.net/images/index_r3_c2.png": "_external/www.grademyteacher.net/images/index_r3_c2.png",
+  "20220812232443 http://www.grademyteacher.net/images/pepperAndPanBG3j.png": "_external/www.grademyteacher.net/images/pepperAndPanBG3j.png"
+}

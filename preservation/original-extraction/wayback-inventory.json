@@ -1,0 +1,165 @@
+{
+  "config": {
+    "url": "https://grademyteacher.net/",
+    "output": "grademyteacher_2020",
+    "timestamp": "20201101031112",
+    "strategy": "nearest",
+    "from_timestamp": null,
+    "to_timestamp": null,
+    "scope_type": "domain",
+    "scope": null,
+    "statuses": [
+      "200",
+      "3xx"
+    ],
+    "mime_types": [],
+    "exclude_mime_types": [],
+    "all_timestamps": false,
+    "external_hosts": [],
+    "external_depth": 0,
+    "external_budget": 0,
+    "discover_javascript": true,
+    "verify_digests": true,
+    "export_warc": false,
+    "workers": 1,
+    "delay": 0.75,
+    "page_size": 5000,
+    "inventory_only": false
+  },
+  "capture_records": 12,
+  "captures": [
+    {
+      "urlkey": "net,grademyteacher)/robots.txt",
+      "timestamp": "20080602154552",
+      "original": "http://grademyteacher.net/robots.txt",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "AWZB6QIRMPHROAVM4OGM6HRPUYY4THX2",
+      "length": "735",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/images",
+      "timestamp": "20120423232423",
+      "original": "http://grademyteacher.net:80/images",
+      "mimetype": "text/html",
+      "statuscode": "301",
+      "digest": "3WHN6TFCGLM6TOPZRNC2YIMIGFWKDURH",
+      "length": "406",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/",
+      "timestamp": "20120609033904",
+      "original": "http://grademyteacher.net:80/?",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "H3PVJ6YMYI7GKPCZWH6F7PFEKSKWJNYZ",
+      "length": "923",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/images/index_r3_c2.png",
+      "timestamp": "20190429134519",
+      "original": "http://grademyteacher.net/images/index_r3_c2.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "AAAKDNOXJJYWI3UTYPV6CMQRNU54F5K7",
+      "length": "657138",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/images/pepperandpanbg3j.png",
+      "timestamp": "20190429134519",
+      "original": "http://grademyteacher.net/images/pepperAndPanBG3j.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "ZJFBPRET6U4AT7MAOKJILVG4LGKAPM3D",
+      "length": "45000",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/",
+      "timestamp": "20200808204401",
+      "original": "http://grademyteacher.net:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "H3PVJ6YMYI7GKPCZWH6F7PFEKSKWJNYZ",
+      "length": "946",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/",
+      "timestamp": "20200810200657",
+      "original": "http://www.grademyteacher.net:80/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "H3PVJ6YMYI7GKPCZWH6F7PFEKSKWJNYZ",
+      "length": "947",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/",
+      "timestamp": "20201101031112",
+      "original": "http://grademyteacher.net/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "H3PVJ6YMYI7GKPCZWH6F7PFEKSKWJNYZ",
+      "length": "1259",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/",
+      "timestamp": "20201101133741",
+      "original": "http://www.grademyteacher.net/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "H3PVJ6YMYI7GKPCZWH6F7PFEKSKWJNYZ",
+      "length": "1261",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/",
+      "timestamp": "20211209071132",
+      "original": "https://grademyteacher.net/",
+      "mimetype": "text/html",
+      "statuscode": "200",
+      "digest": "EYZOZJZGHZVEMWGOYZ7OOJIT5WDMJGEH",
+      "length": "864",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/images/index_r3_c2.png",
+      "timestamp": "20220812225905",
+      "original": "http://www.grademyteacher.net/images/index_r3_c2.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "AAAKDNOXJJYWI3UTYPV6CMQRNU54F5K7",
+      "length": "659117",
+      "source": "scope",
+      "depth": 0
+    },
+    {
+      "urlkey": "net,grademyteacher)/images/pepperandpanbg3j.png",
+      "timestamp": "20220812232443",
+      "original": "http://www.grademyteacher.net/images/pepperAndPanBG3j.png",
+      "mimetype": "image/png",
+      "statuscode": "200",
+      "digest": "ZJFBPRET6U4AT7MAOKJILVG4LGKAPM3D",
+      "length": "44629",
+      "source": "scope",
+      "depth": 0
+    }
+  ],
+  "missing_for_snapshot_strategy": []
+}
