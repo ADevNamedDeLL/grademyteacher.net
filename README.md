@@ -18,7 +18,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 
 The original page was built as a single 995 × 952 image with an HTML image map for its social links. That presentation and its image-map links have been retained. The page is centered horizontally, the original repeating pepper-and-pan background is preserved, and a preservation disclaimer footer has been added below the page. No missing page artwork or content has been recreated.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
